@@ -3,9 +3,9 @@ class Roost < Formula
 
   desc "Terminal session manager for Claude Code"
   homepage "https://github.com/dmcphearson/agent-roost"
-  url "https://github.com/dmcphearson/agent-roost/archive/refs/tags/v2026.11.10.tar.gz"
-  sha256 "61455c7b92be073896776e50093b461d8a119cf09f92dcba9157783eeb178b6f"
-  license "Apache-2.0"
+  url "https://github.com/dmcphearson/agent-roost/archive/refs/tags/v2026.11.29.tar.gz"
+  sha256 "5d713466f1468f9f10bddd70f725dd2ededd49e11dfed7e8d361b28c190251b8"
+  license "GPL-3.0-only"
 
   depends_on :macos
   depends_on "micro"
