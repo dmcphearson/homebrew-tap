@@ -1,10 +1,10 @@
 cask "gateway" do
-  version "1.0.5"
-  sha256 "5b7d7869f773354559936d62da11f09523cddaa1160abc4cd2c56bd4cb573d7d"
+  version "1.0.6"
+  sha256 "d8cbb5e2ab9868033dc3b24716a902644cc83fd53215482aa53dc4b4cae43067"
 
   url "https://github.com/dmcphearson/gateway/releases/download/v#{version}/Gateway_v#{version}.zip"
   name "Gateway"
-  desc "Menu bar app that keeps AWS SSO sessions and tokens fresh"
+  desc "Menu bar app that keeps AWS SSO and IAM role credentials fresh"
   homepage "https://github.com/dmcphearson/gateway"
 
   livecheck do
